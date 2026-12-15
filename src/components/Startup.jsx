@@ -66,7 +66,7 @@ export default function Startup() {
             </div>
 
             <a
-              href="https://qyzen-iota.vercel.app/"
+              href="https://qyzensoftwaresolutions.info-qyzen.workers.dev/"
               target="_blank"
               rel="noreferrer"
               className="startup-cta mono"
